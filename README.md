@@ -4,7 +4,7 @@ A smooth, lag-free Android home screen launcher featuring a translucent **Liquid
 
 ## Download APK
 
-Grab the latest install-ready signed release APK from the **[Releases](../../releases)** page (`LiquidGlassLauncher.apk`, ~4.2 MB).
+**[⬇️ Download LiquidGlassLauncher.apk (4.2 MB)](https://github.com/nischaymagre28-commits/liquid-glass-launcher/raw/main/releases/LiquidGlassLauncher.apk)**
 
 - **Compatibility:** Android 5.0 (API 21) – Android 15/16 (API 35+)
 - **Package:** `com.liquidglass.launcher`
