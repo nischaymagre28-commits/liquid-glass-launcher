@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="settings_title">Liquid Glass Studio</string>
+    <string name="notif_service_label">Liquid Glass Notifications</string>
+    <string name="search_hint">Search apps, math, web…</string>
+    <string name="swipe_to_unlock">Swipe up to unlock</string>
+</resources>

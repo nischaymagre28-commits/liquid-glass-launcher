@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_white_high">#E6FFFFFF</color>
+    <color name="glass_white_mid">#99FFFFFF</color>
+    <color name="glass_white_low">#33FFFFFF</color>
+    <color name="glass_dark_bg">#0C111E</color>
+    <color name="glass_accent_cyan">#5EEBFF</color>
+    <color name="glass_accent_pink">#FF7FD1</color>
+    <color name="glass_accent_violet">#9E82FF</color>
+    <color name="glass_accent_emerald">#4BE396</color>
+</resources>
